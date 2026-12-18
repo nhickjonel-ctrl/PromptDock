@@ -18,6 +18,8 @@ Workspace on the original laptop
 
 ## Operation
 
+The tray Transparency submenu shows the saved percentage and applies presets immediately. Custom opens Settings at the transparency field. The range is 0–96% with 87% as the default.
+
 Ctrl+Alt+Space toggles the input. Enter, Py and the arrow submit in the selected mode. Shift+Enter inserts a newline. Escape hides the field. Ctrl+. cancels. Ctrl+Alt+C copies the last answer again. Right-click the tray icon for settings.
 
 Automatic Detection is the default. Other modes are Output Only, Answer Only, Full Python Code, Answer with Explanation, and Debug and Fix. Processing choices are Automatic, Fast, Smart and Deep Reasoning.

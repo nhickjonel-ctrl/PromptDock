@@ -30,6 +30,12 @@ PromptDock uses a local Qwen2.5-Coder model for general questions and Python. It
 
 No account, subscription, or API key is required. There is no daily question limit. Available memory and the model's context window limit how much it can process at once. Windows clipboard history or sync may retain copied answers.
 
+## Adjust input transparency
+
+Right-click the tray icon and open **Transparency**. Choose a preset to apply and save it immediately, or choose **Custom…**, enter a percentage in Settings, and click **Save**. The setting applies while typing too.
+
+**0%** is fully opaque, **87%** is the default, and **96%** is the faintest setting. Choose a lower percentage to make the input easier to read.
+
 ## Keyboard shortcuts
 
 | Shortcut | Action |

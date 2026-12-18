@@ -69,6 +69,32 @@ public partial class Desk:Form {
  menu.Items.Add("Show AI Input",null,delegate{Reveal();});
  menu.Items.Add("Hide AI Input",null,delegate{Hide();});
  menu.Items.Add("Settings",null,delegate{Configure();});
+ var transparency=new ToolStripMenuItem("Transparency");
+ menu.Items.Add(transparency);
+ foreach(int preset in new[]{0,25,50,75,87,90,96}){
+ int value=preset;
+ string label=value+"%"+(value==0?" (opaque)":value==87?" (default)":value==96?" (faintest)":"");
+ var item=new ToolStripMenuItem(label){Tag=value};
+ item.Click+=delegate{
+ if(value==opt.Transparency)return;
+ var n=Clone();n.Transparency=value;
+ try{Save(n,Starts());}catch(Exception ex){Report("Error",Error(ex),true);}
+ };
+ transparency.DropDownItems.Add(item);
+ }
+ var custom=new ToolStripMenuItem("Custom…");
+ custom.Click+=delegate{Configure(true);};
+ transparency.DropDownItems.Add(custom);
+ menu.Opening+=delegate{
+ transparency.Text="Transparency ("+opt.Transparency+"%)";
+ transparency.Enabled=settings==null;
+ bool matched=false;
+ foreach(ToolStripMenuItem item in transparency.DropDownItems){
+ item.Checked=object.Equals(item.Tag,opt.Transparency);
+ matched|=item.Checked;
+ }
+ custom.Checked=!matched;
+ };
  release.Tick+=delegate{StopWorker();};
  var modes=new ToolStripMenuItem("Answer mode");menu.Items.Add(modes);
  foreach(string m in Modes){
@@ -215,7 +241,7 @@ public partial class Desk:Form {
  if(opt.Auto)await CopyText(answer);else Report("Ready","Response ready. Press "+opt.Copy);
  }catch(Exception e){busy=false;if(cancelled){Report("Stopped","Cancelled.");return;}var detail=Error(e);Report(detail.Contains("timed out")?"Timeout":"Retry",detail,true);}
  finally{if(!closing){pulse.Stop();busy=false;send.Text="↑";send.AccessibleName="Send";py.Enabled=true;if(id!=generation)Report("Reset","Conversation reset.");if(Visible)input.Focus();}}}
- void Configure(){
+ void Configure(bool focusTransparency=false){
  if(settings!=null){settings.Activate();return;}Hide();
  using(var f=new Form{Text="PromptDock  /  Settings",Font=Font,StartPosition=FormStartPosition.CenterScreen,ClientSize=new Size(450,535),FormBorderStyle=FormBorderStyle.FixedDialog,MaximizeBox=false,MinimizeBox=false,AutoScaleMode=AutoScaleMode.Dpi,AutoScaleDimensions=new SizeF(96,96)}){
  settings=f;
@@ -228,7 +254,8 @@ public partial class Desk:Form {
  var toggle=new TextBox{Text=opt.Toggle};row("Show / hide",toggle);
  var copy=new TextBox{Text=opt.Copy};row("Copy latest",copy);
  var width=new NumericUpDown{Minimum=140,Maximum=900,Value=opt.Width};row("Width (DIP)",width);
- var alpha=new NumericUpDown{Maximum=96,Value=opt.Transparency};row("Transparency (%)",alpha);
+ var alpha=new NumericUpDown{Maximum=96,Value=Math.Min(96,Math.Max(0,opt.Transparency))};row("Transparency (%)",alpha);
+ if(focusTransparency)f.Shown+=delegate{alpha.Focus();alpha.Select(0,alpha.Text.Length);};
  var theme=new ComboBox{Items={"Automatic","Light","Dark"},DropDownStyle=ComboBoxStyle.DropDownList,SelectedItem=opt.Theme};row("Theme",theme);
  var start=new CheckBox{Checked=Starts(),Text="Start with Windows"};row("Preferences",start);
  var auto=new CheckBox{Checked=opt.Auto,Text="Copy automatically"};row("",auto);
