@@ -1,10 +1,60 @@
-﻿# PromptDock | Offline Python
+# PromptDock | Offline General Knowledge Assistant
 
-The installed copy lives in %LOCALAPPDATA%\Programs\PromptDock. Click the tray icon or press Ctrl+Alt+Space. Type or paste a problem, then click Py or press Enter. Paste the answer with Ctrl+V. The result never appears in the bar. The fixed-height field scrolls internally. Shift+Enter adds a line, Escape hides, Ctrl+Alt+C copies the last result, and the × button or Ctrl+. cancels. Open the tray menu for settings and answer mode.
+PromptDock is a small Windows taskbar app for asking questions, studying, translating, and working with text. It runs locally after setup. By default, it copies the answer to your clipboard without displaying it in the taskbar.
 
-## Choosing an answer
+## Ask your first question
 
-Use `ask: Translate good morning into Spanish` for a single general request in any mode. Select General Assistant in the tray menu for ongoing writing, summaries, translation or questions. This uses the existing offline coding model, which can make factual mistakes and has no live information. General requests skip Python execution. Switch back to Automatic Detection to run pasted code.
+1. Press **Ctrl+Alt+Space** or click the tray icon.
+2. Type `ask: Why does the Moon look different throughout the month?` and press **Enter**.
+3. Press **Ctrl+V** in a document or text editor to read the answer.
+
+For everyday use, right-click the tray icon and select **Answer mode → General Assistant**. You can then leave out `ask:`. A fresh installation starts in **Automatic Detection**, which is geared toward Python. The `ask:` prefix works in any mode without changing your selection.
+
+## Try these prompts
+
+| Topic | Example in General Assistant |
+| --- | --- |
+| Science | Why does ice float on water? Explain it to a ten-year-old. |
+| History | How did the printing press change education in Europe? |
+| Geography | What makes a monsoon different from a typhoon? |
+| Math | Show me how to find 15% of 840 using mental math. |
+| Languages | Translate “I'll see you tomorrow” into Filipino. Give a casual version and a polite one. |
+| Writing | Rewrite the paragraph below as a short, friendly email. |
+| Study | Turn these notes into five practice questions with a separate answer key. |
+
+For prompts that refer to text, press **Shift+Enter** and paste the material below the question. The field scrolls as you type.
+
+## What works offline
+
+PromptDock uses a local Qwen2.5-Coder model for general questions and Python. It can explain familiar topics and work with text you provide. It cannot browse the web, check live information, or perform actions in other apps. It can get facts, dates, and calculations wrong. Verify important answers against a reliable source.
+
+No account, subscription, or API key is required. There is no daily question limit. Available memory and the model's context window limit how much it can process at once. Windows clipboard history or sync may retain copied answers.
+
+## Keyboard shortcuts
+
+| Shortcut | Action |
+| --- | --- |
+| Ctrl+Alt+Space | Show or hide the input |
+| Enter | Submit a question |
+| Shift+Enter | Insert a new line |
+| Ctrl+. | Cancel the current request |
+| Esc | Hide the input |
+| Ctrl+Alt+C | Copy the last answer again |
+
+## Install on Windows
+
+For a new Windows x64 installation, install Python 3.14 for your user with documentation in the default location. Allow at least 8 GB of free space.
+
+1. Download and extract [PromptDock.zip](./PromptDock.zip).
+2. Open Windows PowerShell in the extracted folder and run `.\InstallLocal.ps1` while connected to the internet. It downloads the models and runtime, verifies their hashes, installs Python dependencies, and builds the local documentation index.
+3. Run `PromptDockSetup.exe` to install the app. The installer alone does not download the models.
+4. Select **General Assistant** from the tray icon's **Answer mode** menu.
+
+The app is unsigned and installs under `%LOCALAPPDATA%\Programs\PromptDock` without elevation.
+
+## Python tools
+
+General Assistant treats pasted code as text. To run Python, switch to **Automatic Detection** or **Output Only**. Other Python modes include **Answer Only**, **Full Python Code**, **Answer with Explanation**, and **Debug and Fix**.
 
 - Automatic Detection routes runnable code to isolated execution and questions to the appropriate solver. A simple loop with entirely missing indentation can be repaired. Use explicit modes for ambiguous prompts.
 - Output Only captures stdout, including line endings. A bare arithmetic expression is evaluated. Empty stdout produces (no output). Exceptions include captured error details. No interactive stdin is supplied. Use io.StringIO for example input.
@@ -23,9 +73,7 @@ The WASI guest runs CPython 3.15.2 with a read-only standard library, no user di
 
 The model uses a 6,144-token context. Large model prompts are split and summarized. Summaries and compressed history may lose details. Large executable programs go directly to the guest. Very large submissions over 1.5 MB and incomplete model responses are rejected. Use smaller questions for long multi-file work. File handling, external libraries, subprocesses, true parallelism and OS-dependent programs may require code-only generation. Syntax and visible examples are checked when feasible. Independent hidden tests are part of evaluation, not available for arbitrary questions. Review generated code before running it.
 
-## Installation and removal
-
-This laptop already has the runtime, both models and the current executable. For a fresh Windows x64 installation use Python 3.14 installed per-user with documentation in the default location. From the extracted archive run InstallLocal.ps1 in Windows PowerShell with internet access, then PromptDockSetup.exe. The installer alone only installs the app. The download script checks SHA-256 hashes for both GGUF files, llama.cpp and CPython WASI, installs Python dependencies and builds the documentation index. Allow at least 8 GB free. The app is unsigned. No elevation is required.
+## Build and removal
 
 Build from source with build.ps1. It uses the Windows .NET Framework 4.x C# compiler and embeds solver.py in the x64 executable. The taskbar uses an overlay. Windows does not provide a supported embedded input field. It may move above the bar if space is tight and can overlap icons on a crowded bar.
 
@@ -41,4 +89,3 @@ See results/report.html and results/report.json. Keep supplied results intact. U
 - [Qwen2.5-Coder 7B](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF) and [1.5B](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF)
 - [CPython WASI builds](https://github.com/brettcannon/cpython-wasi-build/releases/tag/v3.15.2) and [Wasmtime](https://github.com/bytecodealliance/wasmtime-py)
 - [HumanEval](https://github.com/openai/human-eval) with license in HumanEval-LICENSE.txt
-Generated and repaired Python includes inline comments. Existing comments, multiline strings and explicit backslash continuations are protected. PromptDock compares the syntax tree before and after adding comments. Narrative automation requests now select code generation. Missing assessment weights are requested interactively.
