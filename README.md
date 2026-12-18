@@ -1,5 +1,7 @@
 # PromptDock | Offline General Knowledge Assistant
 
+**[Download the offline installer for Windows x64 (1.18 GB)](https://github.com/nhickjonel-ctrl/PromptDock/releases/download/offline-x64-2026-12-18/PromptDock-Offline-x64.exe)** · [Installation instructions](#install-on-windows)
+
 PromptDock is a small Windows taskbar app for asking questions, studying, translating, and working with text. It runs locally after setup. By default, it copies the answer to your clipboard without displaying it in the taskbar.
 
 ## Ask your first question
@@ -48,6 +50,20 @@ Right-click the tray icon and open **Transparency**. Choose a preset to apply an
 | Ctrl+Alt+C | Copy the last answer again |
 
 ## Install on Windows
+
+### Single-file offline installer
+
+The full installer is a [GitHub release asset](https://github.com/nhickjonel-ctrl/PromptDock/releases/tag/offline-x64-2026-12-18). The smaller `PromptDockSetup.exe` in the repository requires the separate setup steps below.
+
+To verify the download in PowerShell, run `Get-FileHash .\PromptDock-Offline-x64.exe -Algorithm SHA256`. The expected SHA-256 is `d609b2e6b83ca9e2bb39a78ac620cc719d1b8dc5745931dd2df33a7b653a7663`.
+
+Copy `PromptDock-Offline-x64.exe` to a Windows 10 or 11 x64 PC. Close any running copy of PromptDock, double-click the installer and confirm the installation. Allow 2 GB of free space in addition to the installer. Setup checks the model, runs a short offline test and launches the app. Open **Answer mode → General Assistant** from the tray for everyday questions.
+
+This edition bundles Python, the sandbox, a local reference index and the 1.5B CPU model. It works without a separate Python installation, dedicated GPU or internet connection. It uses the bundled CPU engine even if you previously installed the larger model. The installer is unsigned. Remove it through Windows Settings → Apps → Installed apps → PromptDock.
+
+To build the offline edition on a provisioned development PC, run `build_offline.ps1` from this directory. It uses the packages and cached model from the standard setup below, retrieves license files and writes `dist\PromptDock-Offline-x64.exe`. The build runs the installer's `/verify` check in a temporary directory without installing the application.
+
+### Standard installation with model downloads
 
 For a new Windows x64 installation, install Python 3.14 for your user with documentation in the default location. Allow at least 8 GB of free space.
 

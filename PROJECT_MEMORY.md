@@ -10,6 +10,8 @@ Workspace on the original laptop
 
 ## User preferences
 
+- For every PromptDock update, create a fresh descriptive Git branch from the latest project work, update README.md to match, push the branch to nhickjonel-ctrl/PromptDock and verify the remote commit. Leave earlier branches intact. Link large installers from the README using GitHub Releases.
+
 - Keep the app offline after installation, with no account, cloud fallback, subscription, user API key or daily question quota. Hardware, context size and execution time still constrain requests.
 - Keep the input very discreet even while typing. The default is 87% transparency and 184 by 28 logical pixels. Keep long pasted problems inside the fixed-height field with scrolling. Preserve newlines and indentation.
 - Place the clickable overlay in the Windows 11 taskbar row just left of the tray. Windows does not expose a supported embedded text field. Avoid Explorer injection and keep system controls accessible.
@@ -25,6 +27,8 @@ Ctrl+Alt+Space toggles the input. Enter, Py and the arrow submit in the selected
 Automatic Detection is the default. Other modes are Output Only, Answer Only, Full Python Code, Answer with Explanation, and Debug and Fix. Processing choices are Automatic, Fast, Smart and Deep Reasoning.
 
 ## Implementation and deployment
+
+- For a single offline installer, build_offline.ps1 packages the private Python and CPU-only 1.5B engine in dist/PromptDock-Offline-x64.exe. The dist directory is excluded from Git. Run the EXE with /verify to test extraction and offline inference without installing. The app prefers the bundled Engine directory when present. The smaller PromptDockSetup.exe still needs separately provisioned dependencies on a fresh PC.
 
 - Desk.cs handles WinForms, tray commands, settings, shortcuts, position and clipboard. Offline.cs manages the worker process, timeouts and cleanup. solver.py handles routing, local inference, documentation retrieval, Python execution, code checks and comments.
 - Run build.ps1 from the workspace. It embeds solver.py into the x64 PromptDock.exe and embeds that executable into PromptDockSetup.exe using Setup.cs. Rebuild after editing Python. Codex.cs and Local.cs are historical files excluded from the current build.

@@ -2,6 +2,9 @@
 from pathlib import Path
 import wasmtime as w
 ROOT=Path(os.environ['LOCALAPPDATA'])/'PromptDock'/'Local'
+private=Path(sys.executable).parent.parent
+if (private/'PromptDock.engine').is_file():
+    ROOT=private/'Local'
 cfg=w.Config()
 cfg.epoch_interruption=True
 cfg.cache=True

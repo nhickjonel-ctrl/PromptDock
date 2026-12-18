@@ -22,7 +22,8 @@ public partial class Desk {
  void Launch(){
  StopWorker();
  var root=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Programs","Python");
- string exe=Path.Combine(root,"Python314","python.exe");
+ string exe=Path.Combine(Application.StartupPath,"Engine","Python","python.exe");
+ if(!File.Exists(exe))exe=Path.Combine(root,"Python314","python.exe");
  if(!File.Exists(exe))throw new ApplicationException("Install Python 3.14 and run InstallLocal.ps1.");
  Directory.CreateDirectory(folder);
  var script=Path.Combine(folder,"solver.py");
