@@ -1,0 +1,108 @@
+{"id": "extra/0", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 140.46}
+{"id": "extra/1", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 50.24}
+{"id": "extra/2", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 47.69}
+{"id": "extra/3", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 46.27}
+{"id": "extra/4", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 47.26}
+{"id": "extra/5", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 45.99}
+{"id": "extra/6", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 44.38}
+{"id": "extra/7", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 44.09}
+{"id": "extra/8", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 44.23}
+{"id": "extra/9", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 44.41}
+{"id": "extra/10", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 357.15, "question": "Calculate (86 << 2) | 29", "expected": "349\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (86 << 2) | 29)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/11", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 45.9}
+{"id": "extra/12", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 46.78}
+{"id": "extra/13", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 48.33}
+{"id": "extra/14", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 49.28}
+{"id": "extra/15", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 340.19, "question": "Calculate (83 << 2) | 4", "expected": "332\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (83 << 2) | 4)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/16", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 49.12}
+{"id": "extra/17", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 48.84}
+{"id": "extra/18", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 49.38}
+{"id": "extra/19", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 50.64}
+{"id": "extra/20", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 82.47}
+{"id": "extra/21", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 76.94}
+{"id": "extra/22", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 56.58}
+{"id": "extra/23", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 50.23}
+{"id": "extra/24", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 47.01}
+{"id": "extra/25", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 46.94}
+{"id": "extra/26", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 346.71, "question": "Calculate (28 << 2) | 37", "expected": "117\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (28 << 2) | 37)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/27", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 341.36, "question": "Calculate (2 << 2) | 70", "expected": "78\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (2 << 2) | 70)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/28", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 48.93}
+{"id": "extra/29", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 45.89}
+{"id": "extra/30", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 345.76, "question": "Calculate (31+7)*98", "expected": "3724\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (31+7)*98)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/31", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 62.81}
+{"id": "extra/32", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 62.1}
+{"id": "extra/33", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 63.91}
+{"id": "extra/34", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 398.8, "question": "Calculate (83+19)*71", "expected": "7242\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (83+19)*71)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/35", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 78.22}
+{"id": "extra/36", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 72.78}
+{"id": "extra/37", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 53.66}
+{"id": "extra/38", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 59.82}
+{"id": "extra/39", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 50.15}
+{"id": "extra/40", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 53.89}
+{"id": "extra/41", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 63.04}
+{"id": "extra/42", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 48.24}
+{"id": "extra/43", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 56.49}
+{"id": "extra/44", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 55.37}
+{"id": "extra/45", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 59.1}
+{"id": "extra/46", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 381.84, "question": "Calculate (77 << 2) | 22", "expected": "310\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (77 << 2) | 22)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/47", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 74.5}
+{"id": "extra/48", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 64.45}
+{"id": "extra/49", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 61.6}
+{"id": "extra/50", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 62.22}
+{"id": "extra/51", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 353.05, "question": "Calculate (72 << 2) | 40", "expected": "296\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (72 << 2) | 40)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/52", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 72.43}
+{"id": "extra/53", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 61.04}
+{"id": "extra/54", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 389.8, "question": "Calculate (29+66)*87", "expected": "8265\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (29+66)*87)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/55", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 413.34, "question": "Calculate (47 << 2) | 32", "expected": "188\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (47 << 2) | 32)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/56", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 74.21}
+{"id": "extra/57", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 83.21}
+{"id": "extra/58", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 63.61}
+{"id": "extra/59", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 345.99, "question": "Calculate (38 << 2) | 12", "expected": "156\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (38 << 2) | 12)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/60", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 53.29}
+{"id": "extra/61", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 50.66}
+{"id": "extra/62", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 67.04}
+{"id": "extra/63", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 50.62}
+{"id": "extra/64", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 77.93}
+{"id": "extra/65", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 67.6}
+{"id": "extra/66", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 70.95}
+{"id": "extra/67", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 54.77}
+{"id": "extra/68", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 66.84}
+{"id": "extra/69", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 56.98}
+{"id": "extra/70", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 60.55}
+{"id": "extra/71", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 360.04, "question": "Calculate (46 << 2) | 80", "expected": "248\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (46 << 2) | 80)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/72", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 49.22}
+{"id": "extra/73", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 61.82}
+{"id": "extra/74", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 367.84, "question": "Calculate (18+66)*84", "expected": "7056\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (18+66)*84)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/75", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 59.52}
+{"id": "extra/76", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 57.62}
+{"id": "extra/77", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 49.88}
+{"id": "extra/78", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 46.38}
+{"id": "extra/79", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 330.72, "question": "Calculate (27 << 2) | 87", "expected": "127\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (27 << 2) | 87)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/80", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 46.3}
+{"id": "extra/81", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 44.93}
+{"id": "extra/82", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 346.99, "question": "Calculate (18 << 2) | 83", "expected": "91\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (18 << 2) | 83)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/83", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 331.3, "question": "Calculate (98 << 2) | 95", "expected": "479\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (98 << 2) | 95)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/84", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 45.94}
+{"id": "extra/85", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 43.94}
+{"id": "extra/86", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 43.8}
+{"id": "extra/87", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 44.89}
+{"id": "extra/88", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 45.41}
+{"id": "extra/89", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 44.85}
+{"id": "extra/90", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 44.27}
+{"id": "extra/91", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 43.24}
+{"id": "extra/92", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 44.54}
+{"id": "extra/93", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 45.13}
+{"id": "extra/94", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 339.94, "question": "Calculate (81 << 2) | 34", "expected": "358\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (81 << 2) | 34)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/95", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 45.9}
+{"id": "extra/96", "difficulty": "Supplemental", "topic": "computed MCQ", "passed": true, "ms": 50.59}
+{"id": "extra/97", "difficulty": "Supplemental", "topic": "true false", "passed": true, "ms": 46.91}
+{"id": "extra/98", "difficulty": "Supplemental", "topic": "math", "passed": false, "ms": 334.91, "question": "Calculate (63 << 2) | 27", "expected": "255\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (63 << 2) | 27)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "extra/99", "difficulty": "Supplemental", "topic": "math", "passed": true, "ms": 59.07}
+{"id": "extra/100", "difficulty": "Supplemental", "topic": "multiple modules in memory", "passed": true, "ms": 48.97}
+{"id": "extra/101", "difficulty": "Supplemental", "topic": "hundreds of lines", "passed": true, "ms": 66.63}
+{"id": "extra/102", "difficulty": "Supplemental", "topic": "large stream", "passed": true, "ms": 52.24}
+{"id": "extra/103", "difficulty": "Supplemental", "topic": "C3 hierarchy", "passed": true, "ms": 44.64}
+{"id": "extra/104", "difficulty": "Supplemental", "topic": "late closures and mutation", "passed": true, "ms": 45.57}
+{"id": "extra/105", "difficulty": "Supplemental", "topic": "coroutine scheduling", "passed": true, "ms": 43.98}
+{"id": "extra/106", "difficulty": "Supplemental", "topic": "regression continuation", "passed": true, "ms": 48.72}
+{"id": "extra/107", "difficulty": "Supplemental", "topic": "whitespace", "passed": true, "ms": 62.79}

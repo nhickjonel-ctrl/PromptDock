@@ -1,0 +1,8 @@
+{"id": "recovery/external socket audit block", "difficulty": "Recovery", "topic": "external socket audit block", "passed": true, "ms": 0.01}
+{"id": "recovery/no model for simple output", "difficulty": "Recovery", "topic": "no model for simple output", "passed": true, "ms": 134.92}
+{"id": "recovery/fast local answer", "difficulty": "Recovery", "topic": "fast local answer", "passed": true, "ms": 3138.0}
+{"id": "recovery/server only on loopback", "difficulty": "Recovery", "topic": "server only on loopback", "passed": true, "ms": 1.68}
+{"id": "recovery/model crash and restart", "difficulty": "Recovery", "topic": "model crash and restart", "passed": true, "ms": 2452.69}
+{"id": "recovery/formatted Python", "difficulty": "Recovery", "topic": "formatted Python", "passed": true, "ms": 502.49}
+{"id": "recovery/blank completion", "difficulty": "Recovery", "topic": "blank completion", "passed": false, "ms": 51.56}
+{"id": "recovery/explanation mentions verified output", "difficulty": "Recovery", "topic": "explanation mentions verified output", "passed": true, "ms": 1360.32}

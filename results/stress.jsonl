@@ -1,0 +1,28 @@
+{"id": "stress/loop example", "topic": "loop example", "difficulty": "Supplemental", "passed": true, "ms": 164.27}
+{"id": "stress/floating point", "topic": "floating point", "difficulty": "Supplemental", "passed": true, "ms": 59.31}
+{"id": "stress/mutable default", "topic": "mutable default", "difficulty": "Supplemental", "passed": true, "ms": 60.97}
+{"id": "stress/late binding", "topic": "late binding", "difficulty": "Supplemental", "passed": true, "ms": 54.39}
+{"id": "stress/expression", "topic": "expression", "difficulty": "Supplemental", "passed": true, "ms": 51.39}
+{"id": "stress/arithmetic", "topic": "arithmetic", "difficulty": "Supplemental", "passed": true, "ms": 50.58}
+{"id": "stress/bitwise", "topic": "bitwise", "difficulty": "Supplemental", "passed": true, "ms": 50.04}
+{"id": "stress/multiline", "topic": "multiline", "difficulty": "Supplemental", "passed": true, "ms": 50.74}
+{"id": "stress/empty", "topic": "empty", "difficulty": "Supplemental", "passed": true, "ms": 50.77}
+{"id": "stress/file read", "topic": "file read", "difficulty": "Supplemental", "passed": true, "ms": 51.59}
+{"id": "stress/system path", "topic": "system path", "difficulty": "Supplemental", "passed": true, "ms": 52.69}
+{"id": "stress/network", "topic": "network", "difficulty": "Supplemental", "passed": true, "ms": 165.61}
+{"id": "stress/shell", "topic": "shell", "difficulty": "Supplemental", "passed": true, "ms": 61.28}
+{"id": "stress/subprocess", "topic": "subprocess", "difficulty": "Supplemental", "passed": true, "ms": 293.68}
+{"id": "stress/memory", "topic": "memory", "difficulty": "Supplemental", "passed": true, "ms": 60.86}
+{"id": "stress/timeout", "topic": "timeout", "difficulty": "Supplemental", "passed": true, "ms": 1013.75}
+{"id": "stress/recovery", "topic": "recovery", "difficulty": "Supplemental", "passed": true, "ms": 56.1}
+{"id": "stress/oversized output", "topic": "oversized output", "difficulty": "Supplemental", "passed": true, "ms": 55.12}
+{"id": "stress/large input", "topic": "large input", "difficulty": "Supplemental", "passed": true, "ms": 138.39}
+{"id": "stress/large output", "topic": "large output", "difficulty": "Supplemental", "passed": true, "ms": 60.0}
+{"id": "stress/unicode", "topic": "unicode", "difficulty": "Supplemental", "passed": true, "ms": 58.55}
+{"id": "stress/sys.env", "topic": "sys.env", "difficulty": "Supplemental", "passed": true, "ms": 69.54}
+{"id": "stress/thread restriction", "topic": "thread restriction", "difficulty": "Supplemental", "passed": true, "ms": 109.06}
+{"id": "stress/multiprocessing restriction", "topic": "multiprocessing restriction", "difficulty": "Supplemental", "passed": true, "ms": 81.64}
+{"id": "stress/nested graphs", "topic": "nested graphs", "difficulty": "Supplemental", "passed": true, "ms": 74.6}
+{"id": "stress/structured input", "topic": "structured input", "difficulty": "Supplemental", "passed": true, "ms": 69.37}
+{"id": "stress/exception handling", "topic": "exception handling", "difficulty": "Supplemental", "passed": true, "ms": 82.15}
+{"id": "stress/deterministic docs", "topic": "deterministic docs", "difficulty": "Supplemental", "passed": true, "ms": 26.4}

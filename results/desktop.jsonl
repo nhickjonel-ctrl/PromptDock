@@ -1,0 +1,11 @@
+{"id": "ui/shortcut hide", "topic": "shortcut hide", "difficulty": "Desktop", "passed": true, "ms": null}
+{"id": "ui/shortcut show", "topic": "shortcut show", "difficulty": "Desktop", "passed": true, "ms": null}
+{"id": "ui/Shift Enter", "topic": "Shift Enter", "difficulty": "Desktop", "passed": true, "ms": null}
+{"id": "ui/indentation and clipboard", "topic": "indentation and clipboard", "difficulty": "Desktop", "passed": true, "ms": null}
+{"id": "ui/large clipboard", "topic": "large clipboard", "difficulty": "Desktop", "passed": true, "ms": null}
+{"id": "ui/rapid sequential", "topic": "rapid sequential", "difficulty": "Desktop", "passed": true, "ms": null}
+{"id": "ui/stable position", "topic": "stable position", "difficulty": "Desktop", "passed": true, "ms": null}
+{"id": "ui/cancel and recover", "topic": "cancel and recover", "difficulty": "Desktop", "passed": true, "ms": null}
+{"id": "ui/worker crash restart", "topic": "worker crash restart", "difficulty": "Desktop", "passed": true, "ms": null}
+{"id": "ui/clipboard contention and recopy", "topic": "clipboard contention and recopy", "difficulty": "Desktop", "passed": true, "ms": null}
+{"id": "ui/shell still present", "topic": "shell still present", "difficulty": "Desktop", "passed": true, "ms": null}

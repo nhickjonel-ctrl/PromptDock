@@ -1,0 +1,28 @@
+{"id": "stress/loop example", "topic": "loop example", "difficulty": "Supplemental", "passed": true, "ms": 144.22}
+{"id": "stress/floating point", "topic": "floating point", "difficulty": "Supplemental", "passed": true, "ms": 54.72}
+{"id": "stress/mutable default", "topic": "mutable default", "difficulty": "Supplemental", "passed": true, "ms": 51.63}
+{"id": "stress/late binding", "topic": "late binding", "difficulty": "Supplemental", "passed": true, "ms": 51.07}
+{"id": "stress/expression", "topic": "expression", "difficulty": "Supplemental", "passed": true, "ms": 50.35}
+{"id": "stress/arithmetic", "topic": "arithmetic", "difficulty": "Supplemental", "passed": false, "ms": 360.13, "question": "Calculate (2**10+8)//3", "expected": "344\n", "actual": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(Calculate (2**10+8)//3)\n          ^^^^^^^^^\nNameError: name 'Calculate' is not defined"}
+{"id": "stress/bitwise", "topic": "bitwise", "difficulty": "Supplemental", "passed": true, "ms": 47.17}
+{"id": "stress/multiline", "topic": "multiline", "difficulty": "Supplemental", "passed": true, "ms": 70.87}
+{"id": "stress/empty", "topic": "empty", "difficulty": "Supplemental", "passed": true, "ms": 46.99}
+{"id": "stress/file read", "topic": "file read", "difficulty": "Supplemental", "passed": true, "ms": 45.63}
+{"id": "stress/system path", "topic": "system path", "difficulty": "Supplemental", "passed": true, "ms": 43.93}
+{"id": "stress/network", "topic": "network", "difficulty": "Supplemental", "passed": true, "ms": 134.9}
+{"id": "stress/shell", "topic": "shell", "difficulty": "Supplemental", "passed": true, "ms": 47.53}
+{"id": "stress/subprocess", "topic": "subprocess", "difficulty": "Supplemental", "passed": true, "ms": 216.31}
+{"id": "stress/memory", "topic": "memory", "difficulty": "Supplemental", "passed": true, "ms": 43.75}
+{"id": "stress/timeout", "topic": "timeout", "difficulty": "Supplemental", "passed": true, "ms": 1015.7}
+{"id": "stress/recovery", "topic": "recovery", "difficulty": "Supplemental", "passed": true, "ms": 50.27}
+{"id": "stress/oversized output", "topic": "oversized output", "difficulty": "Supplemental", "passed": true, "ms": 50.74}
+{"id": "stress/large input", "topic": "large input", "difficulty": "Supplemental", "passed": true, "ms": 122.02}
+{"id": "stress/large output", "topic": "large output", "difficulty": "Supplemental", "passed": true, "ms": 44.58}
+{"id": "stress/unicode", "topic": "unicode", "difficulty": "Supplemental", "passed": true, "ms": 51.33}
+{"id": "stress/sys.env", "topic": "sys.env", "difficulty": "Supplemental", "passed": true, "ms": 51.44}
+{"id": "stress/thread restriction", "topic": "thread restriction", "difficulty": "Supplemental", "passed": true, "ms": 76.31}
+{"id": "stress/multiprocessing restriction", "topic": "multiprocessing restriction", "difficulty": "Supplemental", "passed": true, "ms": 50.46}
+{"id": "stress/nested graphs", "topic": "nested graphs", "difficulty": "Supplemental", "passed": true, "ms": 50.53}
+{"id": "stress/structured input", "topic": "structured input", "difficulty": "Supplemental", "passed": true, "ms": 48.3}
+{"id": "stress/exception handling", "topic": "exception handling", "difficulty": "Supplemental", "passed": true, "ms": 48.11}
+{"id": "stress/deterministic docs", "topic": "deterministic docs", "difficulty": "Supplemental", "passed": true, "ms": 10.01}

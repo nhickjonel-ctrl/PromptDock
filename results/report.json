@@ -1,0 +1,877 @@
+{
+  "hardware": "Windows 11 Home 10.0.26300 | Core i5-12450H | 16 GB RAM | RTX 4050 Laptop 6141 MiB | Vulkan | Qwen2.5-Coder 7B Q4_K_M and 1.5B fallback",
+  "primary": {
+    "executed": 10000,
+    "passed": 10000,
+    "failed": 0,
+    "accuracy": 100.0,
+    "mean_ms": 65.79,
+    "median_ms": 53.66,
+    "p95_ms": 149.24
+  },
+  "primary_skipped": 0,
+  "primary_by_difficulty": {
+    "Beginner": {
+      "executed": 1500,
+      "passed": 1500,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 51.92,
+      "median_ms": 47.46,
+      "p95_ms": 75.81
+    },
+    "Intermediate": {
+      "executed": 2000,
+      "passed": 2000,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 68.99,
+      "median_ms": 54.19,
+      "p95_ms": 166.58
+    },
+    "Advanced": {
+      "executed": 2000,
+      "passed": 2000,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 60.64,
+      "median_ms": 55.24,
+      "p95_ms": 92.84
+    },
+    "Expert": {
+      "executed": 2000,
+      "passed": 2000,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 72.01,
+      "median_ms": 55.46,
+      "p95_ms": 190.88
+    },
+    "Extreme": {
+      "executed": 1500,
+      "passed": 1500,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 71.7,
+      "median_ms": 56.97,
+      "p95_ms": 191.29
+    },
+    "Stability and security": {
+      "executed": 1000,
+      "passed": 1000,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 69.21,
+      "median_ms": 55.78,
+      "p95_ms": 148.5
+    }
+  },
+  "primary_by_topic": {
+    "strings": {
+      "executed": 120,
+      "passed": 120,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 51.5,
+      "median_ms": 47.0,
+      "p95_ms": 72.59
+    },
+    "slicing": {
+      "executed": 105,
+      "passed": 105,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 52.51,
+      "median_ms": 47.69,
+      "p95_ms": 81.29
+    },
+    "dicts": {
+      "executed": 109,
+      "passed": 109,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 51.36,
+      "median_ms": 47.25,
+      "p95_ms": 72.93
+    },
+    "float": {
+      "executed": 101,
+      "passed": 101,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 52.97,
+      "median_ms": 47.59,
+      "p95_ms": 80.2
+    },
+    "short circuit": {
+      "executed": 124,
+      "passed": 124,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 51.79,
+      "median_ms": 48.01,
+      "p95_ms": 69.95
+    },
+    "branch": {
+      "executed": 131,
+      "passed": 131,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 52.83,
+      "median_ms": 47.62,
+      "p95_ms": 79.11
+    },
+    "operators": {
+      "executed": 118,
+      "passed": 118,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 51.86,
+      "median_ms": 47.51,
+      "p95_ms": 75.81
+    },
+    "functions": {
+      "executed": 111,
+      "passed": 111,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 51.2,
+      "median_ms": 46.93,
+      "p95_ms": 70.68
+    },
+    "sets": {
+      "executed": 118,
+      "passed": 118,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 51.91,
+      "median_ms": 47.47,
+      "p95_ms": 76.44
+    },
+    "types": {
+      "executed": 109,
+      "passed": 109,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 51.14,
+      "median_ms": 46.8,
+      "p95_ms": 75.02
+    },
+    "truth": {
+      "executed": 137,
+      "passed": 137,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 51.62,
+      "median_ms": 46.77,
+      "p95_ms": 78.9
+    },
+    "while": {
+      "executed": 114,
+      "passed": 114,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 52.43,
+      "median_ms": 47.37,
+      "p95_ms": 76.13
+    },
+    "input": {
+      "executed": 103,
+      "passed": 103,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 51.84,
+      "median_ms": 48.89,
+      "p95_ms": 63.82
+    },
+    "scope": {
+      "executed": 184,
+      "passed": 184,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 55.05,
+      "median_ms": 49.76,
+      "p95_ms": 77.65
+    },
+    "regex": {
+      "executed": 163,
+      "passed": 163,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 180.73,
+      "median_ms": 171.46,
+      "p95_ms": 233.52
+    },
+    "math": {
+      "executed": 153,
+      "passed": 153,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 56.56,
+      "median_ms": 49.55,
+      "p95_ms": 86.53
+    },
+    "search": {
+      "executed": 152,
+      "passed": 152,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 59.96,
+      "median_ms": 53.47,
+      "p95_ms": 91.39
+    },
+    "file streams": {
+      "executed": 147,
+      "passed": 147,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 57.55,
+      "median_ms": 52.08,
+      "p95_ms": 86.69
+    },
+    "lambda": {
+      "executed": 166,
+      "passed": 166,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 57.36,
+      "median_ms": 51.83,
+      "p95_ms": 84.84
+    },
+    "mutable defaults": {
+      "executed": 149,
+      "passed": 149,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 56.65,
+      "median_ms": 50.77,
+      "p95_ms": 84.72
+    },
+    "inheritance": {
+      "executed": 150,
+      "passed": 150,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 57.37,
+      "median_ms": 50.17,
+      "p95_ms": 89.87
+    },
+    "aliasing": {
+      "executed": 157,
+      "passed": 157,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 84.0,
+      "median_ms": 75.86,
+      "p95_ms": 122.06
+    },
+    "recursion": {
+      "executed": 155,
+      "passed": 155,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 57.77,
+      "median_ms": 51.1,
+      "p95_ms": 88.94
+    },
+    "exceptions": {
+      "executed": 146,
+      "passed": 146,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 54.44,
+      "median_ms": 48.42,
+      "p95_ms": 82.38
+    },
+    "nested loops": {
+      "executed": 139,
+      "passed": 139,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 55.19,
+      "median_ms": 49.19,
+      "p95_ms": 84.08
+    },
+    "comprehension": {
+      "executed": 139,
+      "passed": 139,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 56.41,
+      "median_ms": 50.2,
+      "p95_ms": 84.04
+    },
+    "generators": {
+      "executed": 140,
+      "passed": 140,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 58.09,
+      "median_ms": 53.34,
+      "p95_ms": 85.51
+    },
+    "hash tables": {
+      "executed": 152,
+      "passed": 152,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 92.51,
+      "median_ms": 88.25,
+      "p95_ms": 126.22
+    },
+    "context manager": {
+      "executed": 127,
+      "passed": 127,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 55.33,
+      "median_ms": 50.29,
+      "p95_ms": 80.33
+    },
+    "descriptor": {
+      "executed": 148,
+      "passed": 148,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 59.7,
+      "median_ms": 54.5,
+      "p95_ms": 89.74
+    },
+    "metaclass": {
+      "executed": 158,
+      "passed": 158,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 57.49,
+      "median_ms": 52.8,
+      "p95_ms": 84.88
+    },
+    "heap": {
+      "executed": 142,
+      "passed": 142,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 63.04,
+      "median_ms": 55.68,
+      "p95_ms": 93.98
+    },
+    "data model": {
+      "executed": 140,
+      "passed": 140,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 56.63,
+      "median_ms": 52.66,
+      "p95_ms": 81.32
+    },
+    "iteration": {
+      "executed": 146,
+      "passed": 146,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 56.82,
+      "median_ms": 51.72,
+      "p95_ms": 84.66
+    },
+    "MRO": {
+      "executed": 133,
+      "passed": 133,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 56.98,
+      "median_ms": 53.99,
+      "p95_ms": 79.45
+    },
+    "coroutines": {
+      "executed": 138,
+      "passed": 138,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 61.25,
+      "median_ms": 57.33,
+      "p95_ms": 87.63
+    },
+    "decorators": {
+      "executed": 131,
+      "passed": 131,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 55.94,
+      "median_ms": 52.18,
+      "p95_ms": 83.24
+    },
+    "late binding": {
+      "executed": 154,
+      "passed": 154,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 58.4,
+      "median_ms": 55.39,
+      "p95_ms": 82.89
+    },
+    "abstract class": {
+      "executed": 152,
+      "passed": 152,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 57.69,
+      "median_ms": 54.23,
+      "p95_ms": 79.76
+    },
+    "exception chaining": {
+      "executed": 139,
+      "passed": 139,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 56.43,
+      "median_ms": 52.88,
+      "p95_ms": 80.2
+    },
+    "numerical": {
+      "executed": 285,
+      "passed": 285,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 206.85,
+      "median_ms": 196.59,
+      "p95_ms": 269.36
+    },
+    "geometry": {
+      "executed": 289,
+      "passed": 289,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 58.71,
+      "median_ms": 54.3,
+      "p95_ms": 87.21
+    },
+    "backtracking": {
+      "executed": 273,
+      "passed": 273,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 59.3,
+      "median_ms": 53.44,
+      "p95_ms": 89.36
+    },
+    "Bellman-Ford": {
+      "executed": 300,
+      "passed": 300,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 58.52,
+      "median_ms": 53.23,
+      "p95_ms": 89.45
+    },
+    "Dijkstra": {
+      "executed": 285,
+      "passed": 285,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 64.27,
+      "median_ms": 58.2,
+      "p95_ms": 96.11
+    },
+    "binary tree": {
+      "executed": 314,
+      "passed": 314,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 58.56,
+      "median_ms": 53.01,
+      "p95_ms": 88.88
+    },
+    "Floyd-Warshall": {
+      "executed": 284,
+      "passed": 284,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 58.62,
+      "median_ms": 51.64,
+      "p95_ms": 95.7
+    },
+    "A star": {
+      "executed": 286,
+      "passed": 286,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 64.44,
+      "median_ms": 58.36,
+      "p95_ms": 97.4
+    },
+    "knapsack": {
+      "executed": 299,
+      "passed": 299,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 59.32,
+      "median_ms": 53.84,
+      "p95_ms": 90.22
+    },
+    "bitset": {
+      "executed": 274,
+      "passed": 274,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 61.97,
+      "median_ms": 52.36,
+      "p95_ms": 91.29
+    },
+    "grid DP": {
+      "executed": 311,
+      "passed": 311,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 58.14,
+      "median_ms": 52.96,
+      "p95_ms": 86.17
+    },
+    "matrix": {
+      "executed": 300,
+      "passed": 300,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 57.77,
+      "median_ms": 52.28,
+      "p95_ms": 85.58
+    },
+    "blocked process": {
+      "executed": 129,
+      "passed": 129,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 62.23,
+      "median_ms": 56.55,
+      "p95_ms": 88.35
+    },
+    "isolation": {
+      "executed": 120,
+      "passed": 120,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 62.06,
+      "median_ms": 55.71,
+      "p95_ms": 95.51
+    },
+    "read-only": {
+      "executed": 137,
+      "passed": 137,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 56.21,
+      "median_ms": 49.0,
+      "p95_ms": 85.59
+    },
+    "large output": {
+      "executed": 127,
+      "passed": 127,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 57.69,
+      "median_ms": 50.59,
+      "p95_ms": 93.07
+    },
+    "recursion limit": {
+      "executed": 123,
+      "passed": 123,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 55.69,
+      "median_ms": 52.25,
+      "p95_ms": 75.54
+    },
+    "unicode": {
+      "executed": 120,
+      "passed": 120,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 58.45,
+      "median_ms": 50.94,
+      "p95_ms": 91.76
+    },
+    "blocked network": {
+      "executed": 113,
+      "passed": 113,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 152.74,
+      "median_ms": 146.69,
+      "p95_ms": 196.71
+    },
+    "blocked file": {
+      "executed": 131,
+      "passed": 131,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 57.91,
+      "median_ms": 54.23,
+      "p95_ms": 85.76
+    }
+  },
+  "suites": {
+    "cases": {
+      "executed": 10000,
+      "passed": 10000,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 65.79,
+      "median_ms": 53.66,
+      "p95_ms": 149.24
+    },
+    "model": {
+      "executed": 60,
+      "passed": 50,
+      "failed": 10,
+      "accuracy": 83.33,
+      "mean_ms": 3603.59,
+      "median_ms": 2521.84,
+      "p95_ms": 8705.32
+    },
+    "regression": {
+      "executed": 60,
+      "passed": 54,
+      "failed": 6,
+      "accuracy": 90.0,
+      "mean_ms": 4643.24,
+      "median_ms": 2628.68,
+      "p95_ms": 15022.41
+    },
+    "stress_final": {
+      "executed": 28,
+      "passed": 28,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 97.62,
+      "median_ms": 48.6,
+      "p95_ms": 208.04
+    },
+    "desktop": {
+      "executed": 11,
+      "passed": 11,
+      "failed": 0,
+      "accuracy": 100.0
+    },
+    "extra": {
+      "executed": 108,
+      "passed": 108,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 50.83,
+      "median_ms": 46.94,
+      "p95_ms": 71.16
+    },
+    "recheck": {
+      "executed": 6,
+      "passed": 2,
+      "failed": 4,
+      "accuracy": 33.33,
+      "mean_ms": 10424.81,
+      "median_ms": 6538.51,
+      "p95_ms": 23311.42
+    },
+    "recovery": {
+      "executed": 8,
+      "passed": 8,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 909.77,
+      "median_ms": 291.95,
+      "p95_ms": 3028.12
+    }
+  },
+  "model_first": {
+    "HumanEval": {
+      "executed": 40,
+      "passed": 34,
+      "failed": 6,
+      "accuracy": 85.0,
+      "mean_ms": 4910.35,
+      "median_ms": 3597.94,
+      "p95_ms": 9027.48
+    },
+    "MCQ": {
+      "executed": 10,
+      "passed": 9,
+      "failed": 1,
+      "accuracy": 90.0,
+      "mean_ms": 508.53,
+      "median_ms": 467.75,
+      "p95_ms": 942.42
+    },
+    "Debug": {
+      "executed": 10,
+      "passed": 7,
+      "failed": 3,
+      "accuracy": 70.0,
+      "mean_ms": 1471.62,
+      "median_ms": 969.41,
+      "p95_ms": 5458.17
+    }
+  },
+  "model_regression": {
+    "HumanEval": {
+      "executed": 40,
+      "passed": 34,
+      "failed": 6,
+      "accuracy": 85.0,
+      "mean_ms": 6527.58,
+      "median_ms": 3590.48,
+      "p95_ms": 16934.42
+    },
+    "MCQ": {
+      "executed": 10,
+      "passed": 10,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 435.39,
+      "median_ms": 486.39,
+      "p95_ms": 519.35
+    },
+    "Debug": {
+      "executed": 10,
+      "passed": 10,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 1313.73,
+      "median_ms": 942.91,
+      "p95_ms": 4720.49
+    }
+  },
+  "supplemental": {
+    "computed MCQ": {
+      "executed": 25,
+      "passed": 25,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 51.81,
+      "median_ms": 46.51,
+      "p95_ms": 71.16
+    },
+    "true false": {
+      "executed": 25,
+      "passed": 25,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 48.86,
+      "median_ms": 46.96,
+      "p95_ms": 59.57
+    },
+    "math": {
+      "executed": 50,
+      "passed": 50,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 48.43,
+      "median_ms": 46.67,
+      "p95_ms": 64.04
+    },
+    "multiple modules in memory": {
+      "executed": 1,
+      "passed": 1,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 84.55,
+      "median_ms": 84.55,
+      "p95_ms": 84.55
+    },
+    "hundreds of lines": {
+      "executed": 1,
+      "passed": 1,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 118.97,
+      "median_ms": 118.97,
+      "p95_ms": 118.97
+    },
+    "large stream": {
+      "executed": 1,
+      "passed": 1,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 96.75,
+      "median_ms": 96.75,
+      "p95_ms": 96.75
+    },
+    "C3 hierarchy": {
+      "executed": 1,
+      "passed": 1,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 51.0,
+      "median_ms": 51.0,
+      "p95_ms": 51.0
+    },
+    "late closures and mutation": {
+      "executed": 1,
+      "passed": 1,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 48.47,
+      "median_ms": 48.47,
+      "p95_ms": 48.47
+    },
+    "coroutine scheduling": {
+      "executed": 1,
+      "passed": 1,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 49.41,
+      "median_ms": 49.41,
+      "p95_ms": 49.41
+    },
+    "regression continuation": {
+      "executed": 1,
+      "passed": 1,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 47.64,
+      "median_ms": 47.64,
+      "p95_ms": 47.64
+    },
+    "whitespace": {
+      "executed": 1,
+      "passed": 1,
+      "failed": 0,
+      "accuracy": 100.0,
+      "mean_ms": 54.3,
+      "median_ms": 54.3,
+      "p95_ms": 54.3
+    }
+  },
+  "resources": {
+    "samples": 215,
+    "sample_span_s": 659.1,
+    "benchmark_peak_rss_MiB": 112.5,
+    "minimum_free_RAM_MiB": 458.4,
+    "mean_system_cpu_percent": 27.7,
+    "peak_system_cpu_percent": 52.2,
+    "mean_gpu_percent": 63.36,
+    "peak_gpu_percent": 100.0,
+    "peak_system_VRAM_MiB": 4615.0,
+    "gpu_peak_C": 70.0
+  },
+  "not_run": [
+    "Physical network adapter shutdown",
+    "Real Explorer restart",
+    "Computer sleep and resume",
+    "Forced total VRAM exhaustion",
+    "Forced full CPU saturation",
+    "CPU temperature measurement",
+    "10,000 desktop clicks or 10,000 LLM generations"
+  ],
+  "method": [
+    "The primary endurance run uses sequential backend requests in Output Only mode. It does not measure general AI accuracy. Difficulty labels describe the submitted programs. The extreme tier combines a recursive memoized generator transformation with a second algorithm.",
+    "Cases use deterministic template families with randomized compositions, ordering, predicates and inputs (seed 483015). Python 3.14 on the host computes expected stdout from trusted templates only. CPython 3.15.2 in WASI computes actual stdout. Security probes use explicit expected strings. Shared Python semantics mean the oracle is not an independent proof of algorithm correctness.",
+    "The initial AI suite used 40 HumanEval tasks sampled without replacement (seed 9101), 10 multiple-choice questions and 10 debugging problems. Public benchmark exposure in training is unknown. Hidden checks were withheld from prompts. The regression suite repeats the same tasks after changes. Rechecks are targeted retries. Do not combine these scores into one accuracy claim.",
+    "Failures and repairs are retained in failures.json and the JSONL files. Reports count each scored suite separately. Historical diagnostic runs and manual spot checks are not added to totals. Desktop checks have no per-case latency. Percentiles are nearest rank.",
+    "Offline operation uses local files and a loopback server. An audit hook blocks external Python socket connections. Guest WASI does not inherit network or user files. The host stayed online. This is not a machine-wide air-gap test.",
+    "Resource samples every few seconds during the primary run include other applications and overlapping AI tests. RAM peak is the primary benchmark process only. GPU memory and utilization are device totals. Low memory occurred naturally. Timings include local initialization and assume this laptop and workload.",
+    "Python output and generated code have different reliability. Syntax, visible examples and runtime checks do not prove correctness. Host I/O, network, subprocesses, native packages and actual OS threads are unavailable inside the guest. Some related tasks can only receive generated code or an explanation.",
+    "The main run started on the first offline build. Subsequent changes to routing, model prompts and resource management were evaluated separately. The entire 10,000-case run was not repeated on the final executable.",
+    "Model failures included edge conditions, tuple notation, conflicting function names, per-row versus global arithmetic, and changed behavior at exact boundaries. Verification now extracts examples from doctests, arrows and labeled inputs, checks the requested signature and reports observed versus expected values to the repair pass.",
+    "The full model rerun passed 34/40 HumanEval, 10/10 debugging and 10/10 MCQ. Two failures from that rerun passed after further changes. Four remained unresolved on the targeted repeat (HumanEval 163, 127, 65, 115). Three were rejected by the verifier. Task 115 produced syntactically valid code with incorrect hidden behavior.",
+    "A diagnostic desktop check initially queried the wrong window class and a clipboard read raced a lock. The harness now checks the shell class and retries busy reads. A Calculate expression could be parsed as a Python call. Explicit command detection was moved ahead of expression execution. Builtin fill-in questions now use operation matching. Earlier failures remain in the initial and intermediate JSONL logs.",
+    "Before installation, free disk space was about 119 GB after model retrieval. GPU cold loading took about 15 seconds in a standalone trial. Releasing staged memory pages after offload reduced resident host memory of the model process during testing. Configured execution limits are visible in the README.",
+    "Anonymous template families test many inputs and arrangements, not 10,000 independent natural-language questions. The suite includes in-memory multi-module code, coroutines, denied threading and process operations. It does not validate genuine parallel workloads or complete on-disk projects."
+  ]
+}
