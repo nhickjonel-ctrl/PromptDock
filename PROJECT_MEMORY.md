@@ -28,6 +28,8 @@ Automatic Detection is the default. Other modes are Output Only, Answer Only, Fu
 
 ## Implementation and deployment
 
+- Desktop editions use build_offline.ps1 -Editions. Lite, Standard and Pro each install one model (0.5B CPU, 1.5B or 7B with optional NVIDIA Vulkan). Setup verifies a matching GGUF beside the EXE or downloads it. See editions/*/README.md and results/desktop_models.json. These installers replace one another. Keep their links and hashes current in future releases.
+
 - For a single offline installer, build_offline.ps1 packages the private Python and CPU-only 1.5B engine in dist/PromptDock-Offline-x64.exe. The dist directory is excluded from Git. Run the EXE with /verify to test extraction and offline inference without installing. The app prefers the bundled Engine directory when present. The smaller PromptDockSetup.exe still needs separately provisioned dependencies on a fresh PC.
 
 - Desk.cs handles WinForms, tray commands, settings, shortcuts, position and clipboard. Offline.cs manages the worker process, timeouts and cleanup. solver.py handles routing, local inference, documentation retrieval, Python execution, code checks and comments.

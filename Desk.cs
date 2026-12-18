@@ -249,7 +249,10 @@ public partial class Desk:Form {
  Action<string,Control> row=(title,c)=>{f.Controls.Add(new Label{Text=title,AutoSize=true,Left=18,Top=y+3});c.SetBounds(196,y,234,27);f.Controls.Add(c);y+=35;};
  var mode=new ComboBox{DropDownStyle=ComboBoxStyle.DropDownList};mode.Items.AddRange(Modes);mode.SelectedItem=opt.Mode;row("Answer mode",mode);
  var speed=new ComboBox{DropDownStyle=ComboBoxStyle.DropDownList,Items={"Automatic","Fast","Smart","Deep Reasoning"},SelectedItem=opt.Speed};row("Processing",speed);
- row("Local model",new Label{Text="Qwen Coder 7B or 1.5B"});
+ string editionFile=Path.Combine(Application.StartupPath,"Engine","Local","edition.txt");
+ string edition=File.Exists(editionFile)?File.ReadAllText(editionFile).Trim():"";
+ string modelLabel=edition=="Lite"?"Lite · 0.5B":edition=="Standard"?"Standard · 1.5B":edition=="Pro"?"Pro · 7B":File.Exists(Path.Combine(Application.StartupPath,"Engine","PromptDock.engine"))?"1.5B CPU":"7B or 1.5B";
+ row("Local model",new Label{Text="Qwen Coder "+modelLabel});
  var timeout=new NumericUpDown{Minimum=1,Maximum=15,Value=Math.Max(1,Math.Min(opt.Timeout,15))};row("Python timeout (s)",timeout);
  var toggle=new TextBox{Text=opt.Toggle};row("Show / hide",toggle);
  var copy=new TextBox{Text=opt.Copy};row("Copy latest",copy);

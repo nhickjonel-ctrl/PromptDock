@@ -7,14 +7,15 @@ local=Path(os.environ['LOCALAPPDATA'])/'PromptDock'/'Local'
 py=Path(sys.base_prefix)
 site=py/'Lib/site-packages'
 build=Path('dist')
-installer=build/'PromptDock-Offline-x64.exe'
+editions='--editions' in sys.argv
+installer=build/('common.exe' if editions else 'PromptDock-Offline-x64.exe')
 shutil.copyfile(build/'stub.exe',installer)
 def add(file,name):
     if '__pycache__' in file.parts or file.suffix in {'.pyc','.pyo'}:return
     z.write(file,name,ZIP_STORED if file.suffix=='.gguf' else ZIP_DEFLATED)
 
 with ZipFile(installer,'a',ZIP_DEFLATED,compresslevel=3) as z:
-    z.writestr('PromptDock.engine','PromptDock CPU edition, Qwen2.5-Coder-1.5B-Instruct Q4_K_M, llama.cpp b6500')
+    z.writestr('PromptDock.engine','PromptDock Qwen2.5-Coder-Instruct Q4_K_M, llama.cpp b6500')
     for name in ['LICENSE-Qwen','LICENSE-llama.cpp']:
         add(build/name,name)
     for name in ['python.exe','python3.dll','python314.dll','LICENSE.txt','vcruntime140.dll','vcruntime140_1.dll']:
@@ -45,5 +46,22 @@ with ZipFile(installer,'a',ZIP_DEFLATED,compresslevel=3) as z:
     add(build/'PromptDock/knowledge.sqlite','knowledge.sqlite')
     add(Path('solver.py'),'solver.py')
     add(Path('verify_engine.py'),'verify.py')
-    add(local/'coder.gguf','Local/coder.gguf')
+    if not editions:add(local/'coder.gguf','Local/coder.gguf')
 print(installer,installer.stat().st_size)
+if editions:
+    vk=local/'vk.zip'
+    assert hashlib.sha256(vk.read_bytes()).hexdigest()=='d485ce9cdda9967d2b27a054bb7e16b57a56a332a4b54b2f02964b95ee591548'
+    for edition in ['Lite','Standard','Pro']:
+        out=build/('PromptDock-'+edition+'-x64.exe')
+        shutil.copyfile(build/(edition+'.stub.exe'),out)
+        with ZipFile(installer) as src, ZipFile(out,'a',ZIP_DEFLATED,compresslevel=2) as z:
+            for name in src.namelist():
+                z.writestr(name,src.read(name))
+                if edition!='Lite' and name.startswith(('Local/bin/msvcp140','Local/bin/vcruntime140')):
+                    z.writestr(name.replace('/bin/','/vk/'),src.read(name))
+            if edition!='Lite':
+                with ZipFile(vk) as archive:
+                    for f in archive.namelist():
+                        if f.endswith('.exe') and f!='llama-server.exe':continue
+                        z.writestr('Local/vk/'+f,archive.read(f))
+        print(out,out.stat().st_size,flush=True)

@@ -1,0 +1,467 @@
+[
+  {
+    "edition": "Lite",
+    "engine": "coder.gguf []",
+    "warmup_seconds": 1.98,
+    "median_seconds": 0.435,
+    "correct": 4,
+    "answers": [
+      {
+        "question": "What is the capital of Japan? Answer with the city only.",
+        "expected": "tokyo",
+        "answer": "Tokyo",
+        "correct": true,
+        "seconds": 0.267
+      },
+      {
+        "question": "Which planet is called the Red Planet? Answer with its name only.",
+        "expected": "mars",
+        "answer": "Mars",
+        "correct": true,
+        "seconds": 0.249
+      },
+      {
+        "question": "Which element has chemical symbol Fe? One word.",
+        "expected": "iron",
+        "answer": "Iron",
+        "correct": true,
+        "seconds": 0.172
+      },
+      {
+        "question": "What is the largest ocean on Earth? Give only its full English name.",
+        "expected": "pacific ocean",
+        "answer": "The largest ocean on Earth is the Pacific Ocean.",
+        "correct": false,
+        "seconds": 0.473
+      },
+      {
+        "question": "Reply only with the number of minutes in two and a half hours.",
+        "expected": "150",
+        "answer": "1.5",
+        "correct": false,
+        "seconds": 0.402
+      },
+      {
+        "question": "A shirt costs 800 pesos before a 15 percent discount. Give only the final price as digits.",
+        "expected": "680",
+        "answer": "1200",
+        "correct": false,
+        "seconds": 0.707
+      },
+      {
+        "question": "If yesterday was Monday, what day is the day after tomorrow? One word.",
+        "expected": "thursday",
+        "answer": "Tuesday",
+        "correct": false,
+        "seconds": 0.434
+      },
+      {
+        "question": "How many r letters are in strawberry? Respond with a single digit.",
+        "expected": "3",
+        "answer": "1",
+        "correct": false,
+        "seconds": 0.308
+      },
+      {
+        "question": "What does print(17 // 5) output in Python? Output only.",
+        "expected": "3",
+        "answer": "11",
+        "correct": false,
+        "seconds": 0.439
+      },
+      {
+        "question": "What does print(\"python\"[1:5:2]) output? Output only.",
+        "expected": "yh",
+        "answer": "python[1:5:2]",
+        "correct": false,
+        "seconds": 0.665
+      },
+      {
+        "question": "What is the output of print(len(set([2, 2, 3, 1])))? Give only the number.",
+        "expected": "3",
+        "answer": "3",
+        "correct": true,
+        "seconds": 0.585
+      },
+      {
+        "question": "What does print(sum(range(2, 10, 3))) output? Answer with digits only.",
+        "expected": "15",
+        "answer": "12",
+        "correct": false,
+        "seconds": 0.436
+      }
+    ]
+  },
+  {
+    "edition": "Standard",
+    "engine": "coder.gguf []",
+    "warmup_seconds": 3.66,
+    "median_seconds": 0.838,
+    "correct": 5,
+    "answers": [
+      {
+        "question": "What is the capital of Japan? Answer with the city only.",
+        "expected": "tokyo",
+        "answer": "Tokyo",
+        "correct": true,
+        "seconds": 0.598
+      },
+      {
+        "question": "Which planet is called the Red Planet? Answer with its name only.",
+        "expected": "mars",
+        "answer": "Mars",
+        "correct": true,
+        "seconds": 0.824
+      },
+      {
+        "question": "Which element has chemical symbol Fe? One word.",
+        "expected": "iron",
+        "answer": "Iron",
+        "correct": true,
+        "seconds": 0.573
+      },
+      {
+        "question": "What is the largest ocean on Earth? Give only its full English name.",
+        "expected": "pacific ocean",
+        "answer": "The largest ocean on Earth is the Pacific Ocean.",
+        "correct": false,
+        "seconds": 1.832
+      },
+      {
+        "question": "Reply only with the number of minutes in two and a half hours.",
+        "expected": "150",
+        "answer": "15",
+        "correct": false,
+        "seconds": 0.787
+      },
+      {
+        "question": "A shirt costs 800 pesos before a 15 percent discount. Give only the final price as digits.",
+        "expected": "680",
+        "answer": "The final price of the shirt after a 15 percent discount is 720 pesos.",
+        "correct": false,
+        "seconds": 2.583
+      },
+      {
+        "question": "If yesterday was Monday, what day is the day after tomorrow? One word.",
+        "expected": "thursday",
+        "answer": "Tuesday",
+        "correct": false,
+        "seconds": 0.852
+      },
+      {
+        "question": "How many r letters are in strawberry? Respond with a single digit.",
+        "expected": "3",
+        "answer": "5",
+        "correct": false,
+        "seconds": 0.563
+      },
+      {
+        "question": "What does print(17 // 5) output in Python? Output only.",
+        "expected": "3",
+        "answer": "3",
+        "correct": true,
+        "seconds": 0.816
+      },
+      {
+        "question": "What does print(\"python\"[1:5:2]) output? Output only.",
+        "expected": "yh",
+        "answer": "\"y\"",
+        "correct": false,
+        "seconds": 0.917
+      },
+      {
+        "question": "What is the output of print(len(set([2, 2, 3, 1])))? Give only the number.",
+        "expected": "3",
+        "answer": "3",
+        "correct": true,
+        "seconds": 0.892
+      },
+      {
+        "question": "What does print(sum(range(2, 10, 3))) output? Answer with digits only.",
+        "expected": "15",
+        "answer": "18",
+        "correct": false,
+        "seconds": 1.158
+      }
+    ]
+  },
+  {
+    "edition": "Standard",
+    "engine": "coder.gguf ['--device', 'Vulkan2', '-ngl', '99', '--split-mode', 'none']",
+    "warmup_seconds": 5.94,
+    "median_seconds": 0.0445,
+    "correct": 5,
+    "answers": [
+      {
+        "question": "What is the capital of Japan? Answer with the city only.",
+        "expected": "tokyo",
+        "answer": "Tokyo",
+        "correct": true,
+        "seconds": 0.043
+      },
+      {
+        "question": "Which planet is called the Red Planet? Answer with its name only.",
+        "expected": "mars",
+        "answer": "Mars",
+        "correct": true,
+        "seconds": 0.042
+      },
+      {
+        "question": "Which element has chemical symbol Fe? One word.",
+        "expected": "iron",
+        "answer": "Iron",
+        "correct": true,
+        "seconds": 0.065
+      },
+      {
+        "question": "What is the largest ocean on Earth? Give only its full English name.",
+        "expected": "pacific ocean",
+        "answer": "The largest ocean on Earth is the Pacific Ocean.",
+        "correct": false,
+        "seconds": 0.108
+      },
+      {
+        "question": "Reply only with the number of minutes in two and a half hours.",
+        "expected": "150",
+        "answer": "15",
+        "correct": false,
+        "seconds": 0.045
+      },
+      {
+        "question": "A shirt costs 800 pesos before a 15 percent discount. Give only the final price as digits.",
+        "expected": "680",
+        "answer": "The final price of the shirt after a 15 percent discount is 720 pesos.",
+        "correct": false,
+        "seconds": 0.198
+      },
+      {
+        "question": "If yesterday was Monday, what day is the day after tomorrow? One word.",
+        "expected": "thursday",
+        "answer": "Tuesday",
+        "correct": false,
+        "seconds": 0.04
+      },
+      {
+        "question": "How many r letters are in strawberry? Respond with a single digit.",
+        "expected": "3",
+        "answer": "5",
+        "correct": false,
+        "seconds": 0.041
+      },
+      {
+        "question": "What does print(17 // 5) output in Python? Output only.",
+        "expected": "3",
+        "answer": "3",
+        "correct": true,
+        "seconds": 0.041
+      },
+      {
+        "question": "What does print(\"python\"[1:5:2]) output? Output only.",
+        "expected": "yh",
+        "answer": "\"y\"",
+        "correct": false,
+        "seconds": 0.056
+      },
+      {
+        "question": "What is the output of print(len(set([2, 2, 3, 1])))? Give only the number.",
+        "expected": "3",
+        "answer": "3",
+        "correct": true,
+        "seconds": 0.05
+      },
+      {
+        "question": "What does print(sum(range(2, 10, 3))) output? Answer with digits only.",
+        "expected": "15",
+        "answer": "18",
+        "correct": false,
+        "seconds": 0.044
+      }
+    ]
+  },
+  {
+    "edition": "Pro",
+    "engine": "coder.gguf []",
+    "warmup_seconds": 28.02,
+    "median_seconds": 4.286,
+    "correct": 8,
+    "answers": [
+      {
+        "question": "What is the capital of Japan? Answer with the city only.",
+        "expected": "tokyo",
+        "answer": "Tokyo",
+        "correct": true,
+        "seconds": 3.377
+      },
+      {
+        "question": "Which planet is called the Red Planet? Answer with its name only.",
+        "expected": "mars",
+        "answer": "Mars",
+        "correct": true,
+        "seconds": 3.809
+      },
+      {
+        "question": "Which element has chemical symbol Fe? One word.",
+        "expected": "iron",
+        "answer": "Iron",
+        "correct": true,
+        "seconds": 2.569
+      },
+      {
+        "question": "What is the largest ocean on Earth? Give only its full English name.",
+        "expected": "pacific ocean",
+        "answer": "The largest ocean on Earth is the Pacific Ocean.",
+        "correct": false,
+        "seconds": 6.424
+      },
+      {
+        "question": "Reply only with the number of minutes in two and a half hours.",
+        "expected": "150",
+        "answer": "150",
+        "correct": true,
+        "seconds": 4.224
+      },
+      {
+        "question": "A shirt costs 800 pesos before a 15 percent discount. Give only the final price as digits.",
+        "expected": "680",
+        "answer": "680",
+        "correct": true,
+        "seconds": 7.139
+      },
+      {
+        "question": "If yesterday was Monday, what day is the day after tomorrow? One word.",
+        "expected": "thursday",
+        "answer": "Wednesday",
+        "correct": false,
+        "seconds": 4.084
+      },
+      {
+        "question": "How many r letters are in strawberry? Respond with a single digit.",
+        "expected": "3",
+        "answer": "3",
+        "correct": true,
+        "seconds": 4.121
+      },
+      {
+        "question": "What does print(17 // 5) output in Python? Output only.",
+        "expected": "3",
+        "answer": "3",
+        "correct": true,
+        "seconds": 4.348
+      },
+      {
+        "question": "What does print(\"python\"[1:5:2]) output? Output only.",
+        "expected": "yh",
+        "answer": "yhn",
+        "correct": false,
+        "seconds": 4.548
+      },
+      {
+        "question": "What is the output of print(len(set([2, 2, 3, 1])))? Give only the number.",
+        "expected": "3",
+        "answer": "3",
+        "correct": true,
+        "seconds": 6.531
+      },
+      {
+        "question": "What does print(sum(range(2, 10, 3))) output? Answer with digits only.",
+        "expected": "15",
+        "answer": "12",
+        "correct": false,
+        "seconds": 5.594
+      }
+    ]
+  },
+  {
+    "edition": "Pro",
+    "engine": "coder.gguf ['--device', 'Vulkan2', '-ngl', '99', '--split-mode', 'none']",
+    "warmup_seconds": 19.64,
+    "median_seconds": 0.16999999999999998,
+    "correct": 8,
+    "answers": [
+      {
+        "question": "What is the capital of Japan? Answer with the city only.",
+        "expected": "tokyo",
+        "answer": "Tokyo",
+        "correct": true,
+        "seconds": 0.182
+      },
+      {
+        "question": "Which planet is called the Red Planet? Answer with its name only.",
+        "expected": "mars",
+        "answer": "Mars",
+        "correct": true,
+        "seconds": 0.185
+      },
+      {
+        "question": "Which element has chemical symbol Fe? One word.",
+        "expected": "iron",
+        "answer": "Iron",
+        "correct": true,
+        "seconds": 0.141
+      },
+      {
+        "question": "What is the largest ocean on Earth? Give only its full English name.",
+        "expected": "pacific ocean",
+        "answer": "The largest ocean on Earth is the Pacific Ocean.",
+        "correct": false,
+        "seconds": 0.46
+      },
+      {
+        "question": "Reply only with the number of minutes in two and a half hours.",
+        "expected": "150",
+        "answer": "150",
+        "correct": true,
+        "seconds": 0.191
+      },
+      {
+        "question": "A shirt costs 800 pesos before a 15 percent discount. Give only the final price as digits.",
+        "expected": "680",
+        "answer": "680",
+        "correct": true,
+        "seconds": 0.197
+      },
+      {
+        "question": "If yesterday was Monday, what day is the day after tomorrow? One word.",
+        "expected": "thursday",
+        "answer": "Wednesday",
+        "correct": false,
+        "seconds": 0.135
+      },
+      {
+        "question": "How many r letters are in strawberry? Respond with a single digit.",
+        "expected": "3",
+        "answer": "3",
+        "correct": true,
+        "seconds": 0.137
+      },
+      {
+        "question": "What does print(17 // 5) output in Python? Output only.",
+        "expected": "3",
+        "answer": "3",
+        "correct": true,
+        "seconds": 0.135
+      },
+      {
+        "question": "What does print(\"python\"[1:5:2]) output? Output only.",
+        "expected": "yh",
+        "answer": "yhn",
+        "correct": false,
+        "seconds": 0.176
+      },
+      {
+        "question": "What is the output of print(len(set([2, 2, 3, 1])))? Give only the number.",
+        "expected": "3",
+        "answer": "3",
+        "correct": true,
+        "seconds": 0.135
+      },
+      {
+        "question": "What does print(sum(range(2, 10, 3))) output? Answer with digits only.",
+        "expected": "15",
+        "answer": "12",
+        "correct": false,
+        "seconds": 0.164
+      }
+    ]
+  }
+]

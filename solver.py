@@ -79,16 +79,21 @@ def call(path,payload=None):
 
 def start_model(small=False,cpu=False):
     global server,port,nonce,loaded
+    edition=(ROOT/'edition.txt').read_text().strip() if (ROOT/'edition.txt').is_file() else ''
     if server is not None and server.poll() is None:
+        if edition:return
         if (small and 'coder7' in loaded) or (not small and 'coder7' not in loaded and 'Vulkan' in loaded and free_ram()>3000):stop_model()
         else:return
     binary=ROOT/'bin/llama-server.exe'
     args=[]
     model='coder.gguf'
     if not cpu and (ROOT/'vk/llama-server.exe').exists():
-        devices=subprocess.run([str(ROOT/'vk/llama-server.exe'),'--list-devices'],capture_output=True,timeout=10,creationflags=subprocess.CREATE_NO_WINDOW)
+        try:
+            devices=subprocess.run([str(ROOT/'vk/llama-server.exe'),'--list-devices'],capture_output=True,timeout=10,creationflags=subprocess.CREATE_NO_WINDOW)
+        except (OSError,subprocess.TimeoutExpired):
+            return start_model(small,cpu=True)
         found=re.search(r'(Vulkan\d+): NVIDIA [^\n]*?, (\d+) MiB free', (devices.stdout+devices.stderr).decode(errors='replace'))
-        if found and int(found[2])>=1550:
+        if found and int(found[2])>=(4800 if edition=='Pro' else 1550):
             binary=ROOT/'vk/llama-server.exe'
             args=['--device',found[1],'-ngl','99','--split-mode','none']
             if not small and int(found[2])>=4800 and free_ram()>1600 and (ROOT/'coder7.gguf').exists():model='coder7.gguf'
@@ -98,7 +103,7 @@ def start_model(small=False,cpu=False):
         port=sock.getsockname()[1]
     nonce=secrets.token_hex(24)
     server=subprocess.Popen([str(binary),'-m',str(ROOT/model),'-c','6144','-b','256','-ub','128','-t','4','-np','1','--no-webui','--host','127.0.0.1','--port',str(port),'--api-key',nonce,*args],cwd=ROOT,stdin=subprocess.DEVNULL,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,creationflags=subprocess.CREATE_NO_WINDOW)
-    for _ in range(350):
+    for _ in range(1000 if edition=='Pro' else 350):
         if server.poll() is not None:break
         try:
             if call('/health').get('status')=='ok':

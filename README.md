@@ -1,8 +1,34 @@
 # PromptDock | Offline General Knowledge Assistant
 
-**[Download the offline installer for Windows x64 (1.18 GB)](https://github.com/nhickjonel-ctrl/PromptDock/releases/download/offline-x64-2026-12-18/PromptDock-Offline-x64.exe)** · [Installation instructions](#install-on-windows)
-
 PromptDock is a small Windows taskbar app for asking questions, studying, translating, and working with text. It runs locally after setup. By default, it copies the answer to your clipboard without displaying it in the taskbar.
+
+## Choose your desktop edition
+
+**Start with [Standard](https://github.com/nhickjonel-ctrl/PromptDock/releases/download/desktop-model-editions-v1/PromptDock-Standard-x64.exe) for most PCs.** Choose Lite if memory is tight. Choose Pro if you want the strongest results in our short test and have enough memory. All three use Qwen2.5-Coder Instruct Q4_K_M and include the same taskbar controls, private Python runtime and sandbox.
+
+| Windows 10 or 11 x64 | Suggested hardware | Model download | Free space for setup | Installer |
+| --- | --- | ---: | ---: | --- |
+| [Lite · 0.5B](editions/Lite/README.md) | 4–8 GB RAM, older dual-core CPU | 491 MB | 1 GB | [Lite EXE · 61 MB](https://github.com/nhickjonel-ctrl/PromptDock/releases/download/desktop-model-editions-v1/PromptDock-Lite-x64.exe) |
+| [Standard · 1.5B](editions/Standard/README.md) | 8 GB+ RAM, recent quad-core CPU | 1.12 GB | 2 GB | [Standard EXE · 85 MB](https://github.com/nhickjonel-ctrl/PromptDock/releases/download/desktop-model-editions-v1/PromptDock-Standard-x64.exe) |
+| [Pro · 7B](editions/Pro/README.md) | 16 GB+ RAM, recent six-core CPU, preferably NVIDIA with 6 GB+ VRAM | 4.68 GB | 6 GB | [Pro EXE · 85 MB](https://github.com/nhickjonel-ctrl/PromptDock/releases/download/desktop-model-editions-v1/PromptDock-Pro-x64.exe) |
+
+Press **Ctrl+Shift+Esc** and open **Performance** in Task Manager to check CPU, memory and dedicated GPU memory. These are recommendations based on model size and one test PC. Lite runs on CPU. Standard and Pro can use NVIDIA Vulkan when at least 1,550 MiB and 4,800 MiB of VRAM respectively are free. Otherwise they run the same model on CPU.
+
+**Install one edition.** Exit PromptDock, run the unsigned EXE and confirm. Setup downloads and verifies the model, then tests it. Switching editions replaces the current engine and preserves settings. The space estimates exclude the EXE and any model file you bring yourself. For an offline PC, follow the model link in the edition guide and copy the EXE and matching GGUF together. [An earlier standalone CPU installer](#install-on-windows) is also available.
+
+## Model comparison
+
+| Edition | Exact answers | CPU median | RTX 4050 median | Suggested use |
+| --- | ---: | ---: | ---: | --- |
+| Lite | 4/12 | 0.44 s | CPU only | Definitions, short rewrites, simple facts |
+| Standard | 5/12 | 0.84 s | 0.045 s | Everyday questions, summaries, small snippets |
+| Pro | 8/12 | 4.29 s | 0.17 s | Multi-step questions, explanations, Python help |
+
+We ran 12 short `ask:` questions on one i5-12450H laptop with 16 GB RAM and a 6 GB RTX 4050. Times are median wall-clock seconds per answer after warm-up. Most requested answers were a word or number. Longer responses and cold starts take more time. Other work ran during parts of the test, so timings are approximate.
+
+The test covered four facts, four reasoning or arithmetic questions and four Python outputs. All three identified the Pacific Ocean but lost a point for giving a full sentence. Only Pro got the discount and time conversion right. All three missed the weekday question. For Python output, use **Output Only** to run the code directly.
+
+Scoring ignored case, surrounding whitespace and trailing periods. This small test measures answer correctness and format compliance together. It cannot predict accuracy on all subjects, writing or long programs. [See the prompts, replies and timings](results/desktop_models.json) or [review the test script](compare_models.py).
 
 ## Ask your first question
 
@@ -51,7 +77,7 @@ Right-click the tray icon and open **Transparency**. Choose a preset to apply an
 
 ## Install on Windows
 
-### Single-file offline installer
+### Earlier single-file CPU installer
 
 The full installer is a [GitHub release asset](https://github.com/nhickjonel-ctrl/PromptDock/releases/tag/offline-x64-2026-12-18). The smaller `PromptDockSetup.exe` in the repository requires the separate setup steps below.
 
@@ -63,7 +89,7 @@ This edition bundles Python, the sandbox, a local reference index and the 1.5B C
 
 To build the offline edition on a provisioned development PC, run `build_offline.ps1` from this directory. It uses the packages and cached model from the standard setup below, retrieves license files and writes `dist\PromptDock-Offline-x64.exe`. The build runs the installer's `/verify` check in a temporary directory without installing the application.
 
-### Standard installation with model downloads
+### Alternative setup with two models and a separate Python installation
 
 For a new Windows x64 installation, install Python 3.14 for your user with documentation in the default location. Allow at least 8 GB of free space.
 
@@ -89,13 +115,15 @@ Search the documentation index by typing docs: followed by terms, for example do
 
 ## Local engine
 
-No cloud provider, subscription, account or user key is required. No daily or conversation count quota applies. Automatic processing uses direct execution first, then Smart or Deep Reasoning for longer or algorithmic problems. Fast favors 1.5B. Smart favors 7B. Deep uses additional analysis and retry opportunities. GPU use depends on available NVIDIA Vulkan memory. A CPU model is available for recovery. Failure can trigger a retry. Cold model loading takes several seconds. The app releases idle workers after 90 seconds or sooner under memory pressure. PromptDock uses an ephemeral random loopback authentication token generated in memory for llama.cpp, with no account or external API. The app never uploads prompts. Windows clipboard history or cloud clipboard sync can copy results separately.
+No cloud provider, subscription, account or user key is required. No daily or conversation count quota applies. Automatic processing uses direct execution first, then Smart or Deep Reasoning for longer or algorithmic problems. Lite, Standard and Pro keep their installed model across all processing settings. Only the alternative two-model setup can switch between 1.5B and 7B. Deep uses additional analysis and retry opportunities. GPU use depends on available NVIDIA Vulkan memory. A CPU model is available for recovery. Failure can trigger a retry. Cold model loading takes several seconds. The app releases idle workers after 90 seconds or sooner under memory pressure. PromptDock uses an ephemeral random loopback authentication token generated in memory for llama.cpp, with no account or external API. The app never uploads prompts. Windows clipboard history or cloud clipboard sync can copy results separately.
 
 The WASI guest runs CPython 3.15.2 with a read-only standard library, no user directory mounts, no inherited environment, no host subprocess API or usable network socket. Each execution gets a fresh Wasmtime store, 96 MiB guest linear memory, a configurable 1–15 second timeout and 1 MiB per output stream. The outer worker is in a kill-on-close Windows job. Timeout applies to guest execution, not model loading. Total request watchdog is five minutes. The host parses source and formats code but never executes submitted code natively. These controls reduce risk and cannot guarantee protection against every runtime defect.
 
 The model uses a 6,144-token context. Large model prompts are split and summarized. Summaries and compressed history may lose details. Large executable programs go directly to the guest. Very large submissions over 1.5 MB and incomplete model responses are rejected. Use smaller questions for long multi-file work. File handling, external libraries, subprocesses, true parallelism and OS-dependent programs may require code-only generation. Syntax and visible examples are checked when feasible. Independent hidden tests are part of evaluation, not available for arbitrary questions. Review generated code before running it.
 
 ## Build and removal
+
+To build all three desktop editions on a provisioned development PC, run `.\build_offline.ps1 -Editions` in PowerShell. The script builds the three EXEs under `dist` and runs each with `/verify`. Verification downloads models when matching files are absent. To repeat the comparison, place the Lite GGUF in `dist`, keep the two original model files and runtimes in the standard local cache on the same drive, and run `python compare_models.py`. This replaces `results/desktop_models.json` with the new run.
 
 Build from source with build.ps1. It uses the Windows .NET Framework 4.x C# compiler and embeds solver.py in the x64 executable. The taskbar uses an overlay. Windows does not provide a supported embedded input field. It may move above the bar if space is tight and can overlap icons on a crowded bar.
 
